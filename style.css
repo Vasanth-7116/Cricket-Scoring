@@ -1,0 +1,23 @@
+h2,#score{
+    text-align: center;
+}
+#score{
+    border: 10px solid burlywood;
+    height: 40px;
+    width: 60px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#runs{
+    display: flex;
+    justify-content: center;
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1px;
+}

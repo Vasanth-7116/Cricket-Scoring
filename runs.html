@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricter Scoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Score</h2>
+    <div><p id ="score">0</p></div>
+    <div id="runs">
+    <ul>
+        <div><p id="team-name"></p></div>
+        <button onclick="addrun(0)">0</button>
+        <button onclick="addrun(1)">1</button>
+        <button onclick="addrun(2)">2</button>
+        <button onclick="addrun(3)">3</button>
+        <button onclick="addrun(4)">4</button>
+        <button onclick="addrun(6)">6</button>
+        <button onclick="increaseCount()" class="mainbutton">wd</button>
+        <button onclick="increaseCount()" class="mainbutton">nb</button>
+        <button onclick="undo()">undo</button>
+        <div id="extras" style="margin-top: 10px; display: none;">
+            <button class="subbtn"> + 0</button>
+            <button class="subbtn"> + 1</button>
+            <button class="subbtn"> + 2</button>
+            <button class="subbtn"> + 3</button>
+            <button class="subbtn"> + 4</button>
+            <button class="subbtn"> + 6</button>
+        </div>
+        
+    </ul>
+    </div>
+    <div><p></p></div>
+    
+<script src="script.js"></script>
+</body>
+</html>
